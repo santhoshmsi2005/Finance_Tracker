@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-app: #f5f2f8;
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f8fafc;
+  --bg-header: #2a1426;
+  --text-primary: #111827;
+  --text-secondary: #64748b;
+  --border-subtle: #e2e8f0;
+  --accent-primary: #6366f1;
+  --accent-secondary: #8b5cf6;
+  --accent-coral: #f47c6a;
+  --income: #16a34a;
+  --expense: #ef4444;
+  --warning: #f59e0b;
+}
+
+.dark {
+  --bg-app: #140b13;
+  --bg-card: #221220;
+  --bg-card-subtle: #2b1728;
+  --bg-header: #291527;
+  --text-primary: #f8fafc;
+  --text-secondary: #b69eb2;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --accent-primary: #818cf8;
+  --accent-secondary: #a78bfa;
+  --accent-coral: #f47c6a;
+  --income: #34d399;
+  --expense: #fb7185;
+  --warning: #fbbf24;
+}
+
+html,
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-plum-gradient {
+  background: linear-gradient(135deg, #270e23 0%, #4b1b42 52%, #6d2956 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
